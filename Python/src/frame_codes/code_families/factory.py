@@ -13,9 +13,6 @@ from frame_codes.code_families.fourier import (
 from frame_codes.code_families.orthomatdot import (
     OrthoMatDotCodeFamily,
 )
-from frame_codes.code_families.simple_band_circulant import (
-    SimpleBandCirculantCode,
-)
 from frame_codes.code_families.vandermonde import (
     VandermondeCodeFamily,
 )
@@ -30,7 +27,6 @@ CODE_FAMILY_TYPES: dict[CodeType, type[CodeFamily]] = {
     CodeType.NON_CONSECUTIVE_POWERS: VandermondeCodeFamily,
     CodeType.ORTHO_MAT_DOT: OrthoMatDotCodeFamily,
     CodeType.CIRCULANT_PERMUTATION: CirculantPermutationCodeFamily,
-    CodeType.SIMPLE_BAND_CIRCULANT: SimpleBandCirculantCode,
 }
 
 
