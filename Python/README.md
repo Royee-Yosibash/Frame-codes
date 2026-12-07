@@ -25,7 +25,7 @@ worker responses.
 ## Features
 
 - Code families implementation include LPF, BPF, Wishart, Vandermonde, OrthoMatDot,
-  Circulant Permutation, and SimpleBandCirculantCode.
+  and Circulant Permutation.
 - Composable Hydra configurations define experiment inputs, worker dtypes,
   straggler trials, and result collection.
 - Numerical modules provide matrix partitioning, Gram-matrix calculations,
@@ -40,8 +40,6 @@ Use the existing workflows and tests below as examples. Run them from the
 
 See [`test_codes.py`](tests/unit_tests/test_codes.py) for factory selection,
 code generation, and seeded random construction.
-[`test_simple_band_circulant.py`](tests/unit_tests/test_simple_band_circulant.py)
-demonstrates supported band configurations and recovery properties.
 
 ### Run a Hydra experiment
 
@@ -50,7 +48,7 @@ encoder, dispatcher, and decoder, then execute the configured pipeline.
 
 | Configuration | Purpose | Results in the returned workspace |
 | --- | --- | --- |
-| [`simple_band_circulant_matrix_multiplication`](experiments/simple_band_circulant_matrix_multiplication.yaml) | Run matrix multiplication over every selected-size straggler combination. | `sweep_results` |
+| [`matrix_multiplication`](experiments/matrix_multiplication.yaml) | Run Wishart-coded matrix multiplication over every selected-size straggler combination. | `sweep_results` |
 | [`matrix_multiplication_precision`](experiments/matrix_multiplication_precision.yaml) | Compare float64 and float16 workers on the same matrix product. | `sweep_results` |
 | [`ncp_vs_circulant_matrix_multiplication`](experiments/ncp_vs_circulant_matrix_multiplication.yaml) | Compare non-consecutive-powers and Circulant Permutation codes over seeded trials. | `comparison_results` |
 
@@ -74,7 +72,11 @@ writes four PNG files to `Python/outputs/article_figures/` by default.
 
 ## Versioning
 
-Latest version: **0.2.0**, released **November 15, 2026**.
+Latest version: **0.3.0**, released **December 7, 2026**.
+
+Version 0.3.0 removes the band-circulant code family, now maintained in
+[`Band-Circulant-Codes`](https://github.com/Royee-Yosibash/Band-Circulant-Codes),
+and uses Wishart codes for the shared matrix-multiplication examples.
 
 Version 0.2.0 extracts the shared coded-computation framework into `codedcompute`.
 Frame-codes now depends on `codedcompute>=0.5.0` from PyPI. Shared components are

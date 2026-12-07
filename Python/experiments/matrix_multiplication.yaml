@@ -1,5 +1,5 @@
 defaults:
-  - setup/simple_band_circulant_init
+  - setup/matrix_multiplication_init
   - _self_
 
 init:

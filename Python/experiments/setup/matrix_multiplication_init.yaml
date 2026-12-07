@@ -9,7 +9,10 @@ init:
 
   code_family:
     _target_: frame_codes.code_families.factory.create_code_family
-    code_type: SimpleBandCirculantCode
+    code_type: Wishart
+    rng:
+      _target_: numpy.random.default_rng
+      seed: 2026
 
   code_parameters:
     _target_: codedcompute.codes.code_parameters.CodeParameters
