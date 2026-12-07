@@ -1,6 +1,6 @@
 # Frame-codes
 
-Repository release: v0.2.0, November 15, 2026.
+Repository release: v0.3.0, December 7, 2026.
 
 This repository contains the code used to create and show the results in
 Royee Yosibash's master thesis, *Irregular Polynomial Codes for Coded

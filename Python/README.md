@@ -72,7 +72,11 @@ writes four PNG files to `Python/outputs/article_figures/` by default.
 
 ## Versioning
 
-Latest version: **0.2.0**, released **November 15, 2026**.
+Latest version: **0.3.0**, released **December 7, 2026**.
+
+Version 0.3.0 removes the band-circulant code family, now maintained in
+[`Band-Circulant-Codes`](https://github.com/Royee-Yosibash/Band-Circulant-Codes),
+and uses Wishart codes for the shared matrix-multiplication examples.
 
 Version 0.2.0 extracts the shared coded-computation framework into `codedcompute`.
 Frame-codes now depends on `codedcompute>=0.5.0` from PyPI. Shared components are
